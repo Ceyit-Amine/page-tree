@@ -1,0 +1,10 @@
+*
+!Dockerfile
+!requirements.txt
+!demo.py
+!test_demo.py
+!*.sh
+!kernel.rs
+!layout.ld
+!console.py
+!tree.c
